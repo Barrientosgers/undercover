@@ -108,11 +108,11 @@ Success criteria:
 
 Success criteria:
 
-- [ ] An end-to-end test covers the queue, a claim's page and signing off an over-limit claim
-- [ ] One live run of `uv run -m agent` on a freshly seeded queue leaves no claim `waiting` or `in_progress`
+- [x] An end-to-end test covers the queue, a claim's page and signing off an over-limit claim
+- [ ] One live run of `uv run -m agent` on a freshly seeded queue leaves no claim `waiting` or `in_progress` (open: needs OpenRouter credit)
 - [ ] After that run, no payout over $1,000 is paid without a sign-off
-- [ ] In the browser: one claim is signed off and shows as paid with the handler's name
-- [ ] `npm run check` passes
+- [x] In the browser: one claim is signed off and shows as paid with the handler's name
+- [x] `npm run check` passes
 
 ## Before you say implement
 
