@@ -28,7 +28,7 @@ A claim is in one of four states:
 3. **Signing off releases the payment.** The handler picks their name and signs off, and the claim is paid in the same step. There is no sign-in, so the name is taken on trust.
 4. **The agent has no sign-off tool.** Its tools are: read the claim, policy, customer and policy wording; record a decision; pay.
 5. **The model works out the payout.** The pilot has no calculator or rules engine, so we can see how well the model does on its own. A later build can tighten this.
-6. **A failed run frees the claim.** If the agent errors or stops without a decision, the claim goes back to `waiting`.
+6. **A failed run frees the claim.** If the agent errors or stops without a decision, the claim goes back to `waiting`. If it stops after approving $1,000 or less but before paying, the runner pays it (added while building).
 7. **The screens poll every two seconds** to show the agent's steps. This is simpler than streaming.
 
 ## What to expect
@@ -79,11 +79,11 @@ Success criteria:
 
 Success criteria:
 
-- [ ] Tests with a stub model cover an approval and payment, a decline, a referral and a refused over-limit payment
-- [ ] A test shows a run that fails leaves the claim `waiting`
-- [ ] A test shows the queue is worked in order, skipping claims that are not waiting
-- [ ] `uv run -m agent CLM-1001` with a real model records a decision with reasons, a section and its steps
-- [ ] `npm run check:python` passes
+- [x] Tests with a stub model cover an approval and payment, a decline, a referral and a refused over-limit payment
+- [x] A test shows a run that fails leaves the claim `waiting`
+- [x] A test shows the queue is worked in order, skipping claims that are not waiting
+- [x] `uv run -m agent CLM-1001` with a real model records a decision with reasons, a section and its steps
+- [x] `npm run check:python` passes
 
 ## Phase 4: the dashboard
 
