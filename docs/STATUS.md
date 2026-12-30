@@ -3,6 +3,7 @@
 ## Built
 
 - Phase 1: the SQLite database seeded from `data/`, and the operations that read it
+- Phase 2: decisions, payment and sign-off, with the $1,000 limit enforced in the backend
 
 ## Commands
 

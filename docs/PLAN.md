@@ -63,12 +63,12 @@ Success criteria:
 
 Success criteria:
 
-- [ ] Tests show: an approval of $1,000.00 can be paid; one of $1,000.01 is refused until sign-off
-- [ ] Tests show payment is refused for a declined or referred claim, a wrong amount and a second payment
-- [ ] Tests show only a claim in progress can be decided, and a claim cannot be started twice
-- [ ] Tests show sign-off needs a known handler and a claim that is awaiting it, and then pays it
-- [ ] With the server running, `curl` calls take one claim over $1,000 from start to refused payment to sign-off to paid
-- [ ] `npm run check:python` passes
+- [x] Tests show: an approval of $1,000.00 can be paid; one of $1,000.01 is refused until sign-off
+- [x] Tests show payment is refused for a declined or referred claim, a wrong amount and a second payment
+- [x] Tests show only a claim in progress can be decided, and a claim cannot be started twice
+- [x] Tests show sign-off needs a known handler and a claim that is awaiting it, and then pays it
+- [x] With the server running, `curl` calls take one claim over $1,000 from start to refused payment to sign-off to paid
+- [x] `npm run check:python` passes
 
 ## Phase 3: the agent
 
