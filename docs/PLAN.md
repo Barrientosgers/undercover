@@ -94,12 +94,12 @@ Success criteria:
 
 Success criteria:
 
-- [ ] Vitest tests cover the three screens and sign-off, with at least 80% coverage
-- [ ] In the browser with Playwright MCP: the queue shows 25 waiting claims
-- [ ] In the browser: during `uv run -m agent CLM-1001`, its state and steps update without a reload
-- [ ] In the browser: the instructions page shows the text and offers no editing
-- [ ] In the browser: light and dark mode are both readable, with no console errors
-- [ ] `npm run check:ts` passes
+- [x] Vitest tests cover the three screens and sign-off, with at least 80% coverage
+- [x] In the browser with Playwright MCP: the queue shows 25 waiting claims
+- [x] In the browser: during `uv run -m agent CLM-1001`, its state and steps update without a reload
+- [x] In the browser: the instructions page shows the text and offers no editing
+- [x] In the browser: light and dark mode are both readable, with no console errors
+- [x] `npm run check:ts` passes
 
 ## Phase 5: end to end
 

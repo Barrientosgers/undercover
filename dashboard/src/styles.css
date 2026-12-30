@@ -1,0 +1,188 @@
+:root {
+  --page: #f0f4f5;
+  --panel: #ffffff;
+  --ink: #073b4c;
+  --link: #0b6c8a;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #04232e;
+    --panel: #000000;
+    --ink: #cdd8db;
+    --link: #5cc4e4;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: "Instrument Sans", sans-serif;
+}
+
+header {
+  display: flex;
+  gap: 2rem;
+  align-items: baseline;
+  padding: 1rem 2rem;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+a {
+  color: var(--link);
+}
+
+.brand {
+  color: var(--ink);
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+main {
+  padding: 0 2rem 2rem;
+}
+
+.panel {
+  margin-bottom: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.number,
+code,
+pre {
+  font-family: "JetBrains Mono", monospace;
+}
+
+pre,
+code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.counts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.counts strong {
+  display: block;
+  font-size: 1.8rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  font-size: 0.85rem;
+}
+
+.counts .waiting,
+.badge.waiting {
+  background: #ffc145;
+  color: #073b4c;
+}
+
+.counts .in_progress,
+.badge.in_progress {
+  background: #118ab2;
+  color: #ffffff;
+}
+
+.counts .awaiting_sign_off,
+.badge.awaiting_sign_off {
+  background: #f78c6b;
+  color: #073b4c;
+}
+
+.counts .decided,
+.badge.decided {
+  background: #06d6a0;
+  color: #073b4c;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+.verdict {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.sign-off {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+select,
+button {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  font: inherit;
+}
+
+button {
+  border: 0;
+  background: #06d6a0;
+  color: #073b4c;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.steps li {
+  margin-bottom: 0.5rem;
+}
+
+.steps span {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+td a {
+  white-space: nowrap;
+}
+
+.steps .result code {
+  display: block;
+  max-height: 6rem;
+  overflow-y: auto;
+}
