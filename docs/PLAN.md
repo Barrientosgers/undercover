@@ -49,12 +49,12 @@ Sign-in, real payments, customer messages, the claims manual, `data/knowledge.js
 
 Success criteria:
 
-- [ ] `uv run -m backend.seed` reports 25 claims, and running it twice gives the same result
-- [ ] `GET /api/claims` returns CLM-1001 to CLM-1025 in order, all `waiting`
-- [ ] `GET /api/claims/CLM-1001` returns the story, items and documents
-- [ ] `GET /api/claims/CLM-9999` returns 404
-- [ ] A test shows every operation has an `operation_id`, a one-line docstring and no optional inputs
-- [ ] `npm run check:python` passes
+- [x] `uv run -m backend.seed` reports 25 claims, and running it twice gives the same result
+- [x] `GET /api/claims` returns CLM-1001 to CLM-1025 in order, all `waiting`
+- [x] `GET /api/claims/CLM-1001` returns the story, items and documents
+- [x] `GET /api/claims/CLM-9999` returns 404
+- [x] A test shows every operation has an `operation_id`, a one-line docstring and no optional inputs
+- [x] `npm run check:python` passes
 
 ## Phase 2: decisions, payment and sign-off
 

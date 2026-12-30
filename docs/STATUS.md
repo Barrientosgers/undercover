@@ -1,10 +1,11 @@
 # Status
 
-A hello-world skeleton with every check in place:
+## Built
 
-- `backend/`: one route, `GET /api/health`
-- `agent/`: the entry point `run(claim_id, thread_id)`, with one tool that calls the health route
-- `dashboard/`: one page that shows whether the backend is up
-- `e2e/`: one test of that page
+- Phase 1: the SQLite database seeded from `data/`, and the operations that read it
 
-Nothing of UnderCover is built yet. Update this file as you build.
+## Commands
+
+- `npm run dev`: the backend and the dashboard
+- `uv run -m backend.seed` or `npm run seed`: reset the database
+- `npm run check`: every check
